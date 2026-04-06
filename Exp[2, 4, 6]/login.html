@@ -1,0 +1,36 @@
+<html>
+<head>
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function validateLogin(){
+var user = document.getElementById("user").value;
+var pass = document.getElementById("pass").value;
+if(user=="" || pass==""){
+alert("All fields required!");
+return false;}
+}</script>
+</head>
+<body style="background-color: lightyellow;">
+<h1><center>Login</center></h1>
+<hr>
+<center>
+<a href="index.html">Home</a> |
+<a href="login.html">Login</a> |
+<a href="register.html">Register</a>
+</center>
+<hr>
+<center>
+<form onsubmit="return validateLogin()">
+Username:<br>
+<input type="text" id="user"><br><br>
+Password:<br>
+<input type="password" id="pass"><br><br>
+<input type="submit" value="Login">
+</form>
+</center>
+</body>
+</html>
+
+
+

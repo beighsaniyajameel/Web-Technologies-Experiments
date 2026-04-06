@@ -1,0 +1,21 @@
+body {
+margin: 10px;
+font-family: Arial;
+}
+
+h1 {
+text-transform: uppercase;
+}
+
+table {
+border-collapse: collapse;
+}
+
+th {
+background-color: lightyellow;
+color: rgb(243, 118, 118);
+}
+
+a {
+padding: 5px;
+}

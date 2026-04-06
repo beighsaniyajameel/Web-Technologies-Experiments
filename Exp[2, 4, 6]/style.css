@@ -1,0 +1,33 @@
+body {
+font-family: Arial;
+margin: 10px;
+}
+
+h1 {
+text-transform: uppercase;
+}
+
+table {
+border-collapse: collapse;
+margin: auto;
+background-color: white;
+}
+
+th {
+background-color: black;
+color: white;
+}
+
+td {
+text-align: center;
+}
+
+a {
+color: blue;
+padding: 5px;
+}
+
+button {
+padding: 5px 10px;
+cursor: pointer;
+}

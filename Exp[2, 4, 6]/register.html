@@ -1,0 +1,39 @@
+<html>
+<head>
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function validateRegister(){
+var name = document.getElementById("name").value;
+var email = document.getElementById("email").value;
+if(name=="" || email==""){
+alert("Please fill all details");
+return false;}
+}</script>
+</head>
+<body style="background-color: lavender;">
+<h1><center>Register</center></h1>
+<hr>
+<center>
+<a href="index.html">Home</a> |
+<a href="login.html">Login</a> |
+<a href="register.html">Register</a>
+</center>
+<hr>
+<center>
+<form onsubmit="return validateRegister()">
+Name:<br>
+<input type="text" id="name"><br><br>
+Email:<br>
+<input type="email" id="email"><br><br>
+Password:<br>
+<input type="password"><br><br>
+<input type="submit" value="Register">
+</form>
+</center>
+</body>
+</html>
+
+
+
+
