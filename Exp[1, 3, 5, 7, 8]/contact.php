@@ -1,3 +1,9 @@
+<?php
+if($_POST){
+$name = $_POST['name'];
+echo "Hello ".$name;
+}
+?>
 <html>
 <head>
 <title>Contact</title>
@@ -14,7 +20,7 @@ h1 { color: blue; }
 <a href="about.html">About</a> |
 <a href="education.html">Education</a> |
 <a href="skills.html">Skills</a> |
-<a href="contact.html">Contact</a> |
+<a href="contact.php">Contact</a> |
 <a href="calculator.html">Calculator</a>
 </center>
 <hr>
@@ -22,6 +28,11 @@ h1 { color: blue; }
 <b>Fell free to contact me on:</b></b><br>
 Email: saniya@gmail.com <br>
 Phone: +91-9798234560
+<br>
+<form method="post">
+Name: <input type="text" name="name"><br><br>
+<input type="submit">
+</form>
 </p>
 </body>
 </html>
